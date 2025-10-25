@@ -1,0 +1,18 @@
+git checkout --orphan project/hello-world1
+
+uv --help
+uv init
+uv add langchain
+
+
+conda deactivate
+.venv\Scripts\activate  
+pip install langchain-openai 
+uv add python-dotenv black isort
+black .
+isort .
+git status
+git add .
+git status
+git commit -m "environment setup"
+git push
